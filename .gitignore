@@ -1,0 +1,15 @@
+# SOP reference document (not for version control)
+Cafe refund SOP.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node / frontend
+node_modules/
+dist/
+*.log
+
+# Misc
+.env
+.DS_Store
